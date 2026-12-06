@@ -230,7 +230,7 @@
     gap: 6px 18px;
     align-items: center;
   }
-  .tmdb-logo { height: 12px; }
+  .tmdb-logo { height: 24px; width: auto; display: block; }
 
   /* ---------- Mobile: cards stack, path turns vertical ---------- */
   @media (max-width: 760px) {
@@ -281,10 +281,7 @@
 </main>
 
 <footer>
-  <!-- TMDb requires its logo here: download one from
-       https://www.themoviedb.org/about/logos-attribution, save it as tmdb-logo.svg,
-       and uncomment the line below. -->
-  <!-- <img class="tmdb-logo" src="tmdb-logo.svg" alt="TMDB"> -->
+  <a href="https://www.themoviedb.org/" aria-label="TMDB"><img class="tmdb-logo" src="tmdb-logo.svg" alt="TMDB"></a>
   <span>This product uses the TMDB API but is not endorsed or certified by TMDB.</span>
   <span id="updated"></span>
 </footer>
